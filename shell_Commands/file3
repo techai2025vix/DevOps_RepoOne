@@ -1,0 +1,16 @@
+How to clone the GIT URL: 
+
+> open the gitbash, navigate to the selected folder.
+> type the command: git clone https://github.com/santhoshmail2u/devops_0307  , here the folder from github to local is created.
+> change directory to devops_0307 folder.
+> this is the master branch which is in local system. 
+
+In Git Hub:
+1. Step a new repo: DevOps_RepoOne[ ensure it is private]
+2. Now clone the git hub url into local repository(system)
+ github url is https://github.com/techai2025vix/DevOps_RepoOne.git
+ 
+3. open the gitbash, navigate to the selected folder[$ cd devops_learning/]
+4. type the command: git clone https://github.com/techai2025vix/DevOps_RepoOne.git  , give credentials, here the folder from github to local is created.
+5 change directory to 'DevOps_RepoOne' folder.
+6. this is the master branch which is in local system. 
