@@ -14,3 +14,4 @@ In Git Hub:
 4. type the command: git clone https://github.com/techai2025vix/DevOps_RepoOne.git  , give credentials, here the folder from github to local is created.
 5 change directory to 'DevOps_RepoOne' folder.
 6. this is the master branch which is in local system. 
+to generate a token, instead of loggin with password create it from developer settings
