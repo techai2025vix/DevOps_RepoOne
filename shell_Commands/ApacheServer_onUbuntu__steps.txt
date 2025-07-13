@@ -1,0 +1,20 @@
+
+steps:
+Step-1: create a ubuntu vm (make sure to download the .pem file Private key)
+Step-2(if your on windows m/c use gitbash): In the local machine change the directory to .pem file downloaded location
+example: cd Dwonloads 
+Step-3: run ssh command to connect to ubuntu vm
+ssh -i ./pem_file_name.pem username@public_ip_of_vm
+Step-4: run the following commands to install apache
+>> sudo apt update --> to update packages
+>> sudo apt install apache2 -y   [ to confirm its running the command is sudo systemctl status apache2]
+Step-5: Go to the browser hit the url http://20.49.49.41  
+>> Successfuly the page is opened.  
+>> check the apache process is running ps -ef | grep apache.
+>>
+Practice: cd /var/www/html
+you can see index.html -- this is the page which is being loaded/displayed by apache server
+you can modify the content of this file and verify the outcome on browser
+
+sudo su -- login as super user (root)
+echo "modified the contents for practise" > index.html
